@@ -32,10 +32,7 @@ A simple Python GUI app for downloading YouTube videos, built with `yt-dlp` and 
    ```
 
 ## Files
-- `youtube_downloader_gui.py` — GUI version (recommended)
-- `youtube_downloader.py` — command-line version
-- `requirements.txt` — Python dependencies
-
+- `youtube_downloader_gui.py` — GUI version
 ## Notes
 - Only downloads single videos, not playlists.
 - Respect YouTube's Terms of Service and copyright law — only download content you have the right to.
