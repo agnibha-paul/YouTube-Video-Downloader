@@ -4,7 +4,6 @@ A lightweight desktop GUI for downloading YouTube videos or extracting audio, bu
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ## ✨ Features
 
@@ -60,4 +59,6 @@ Issues and pull requests are welcome! If you'd like to add playlist support, a d
 
 ## 📄 License
 
-This project is open source. Add a license file (e.g., MIT) if you'd like to formalize usage terms.
+No license has been specified for this project. That means all rights are reserved by default — others can view the code, but can't legally reuse, modify, or distribute it without your permission.
+
+If you'd like people to be able to freely use or build on this project, consider adding a license such as [MIT](https://choosealicense.com/licenses/mit/) (very permissive) or [GPLv3](https://choosealicense.com/licenses/gpl-3.0/) (requires derivatives to stay open source). GitHub has a simple guide for [adding a license](https://docs.github.com/en/repositories/managing-your-repository-settings-and-features/customizing-your-repository/licensing-a-repository).
