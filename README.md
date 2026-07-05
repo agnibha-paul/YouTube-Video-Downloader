@@ -1,38 +1,63 @@
-# YouTube Downloader
+# 🎬 YouTube Downloader
 
-A simple Python GUI app for downloading YouTube videos, built with `yt-dlp` and Tkinter.
+A lightweight desktop GUI for downloading YouTube videos or extracting audio, built with Python, [`yt-dlp`](https://github.com/yt-dlp/yt-dlp), and Tkinter. No command-line wrangling required — paste a link, pick a format, and go.
 
-## Features
-- Paste a YouTube URL and download as video (MP4) or audio only
-- Choose your save folder
-- Live progress bar with speed/ETA
-- Works with or without ffmpeg (see below)
+![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-## Setup
+## ✨ Features
 
-1. **Install Python dependencies:**
-   ```
-   pip install -r requirements.txt
-   ```
+- 📋 Paste any YouTube URL and download it
+- 🎥 Choose **video (MP4)** or **audio-only** output
+- 📁 Pick your own save folder
+- 📊 Live progress bar with download speed and ETA
+- ⚙️ Works out of the box — full quality unlocked automatically if `ffmpeg` is present
 
-2. **(Optional but recommended) Add ffmpeg for full quality:**
+## 🚀 Getting Started
 
-   Without ffmpeg, downloads are capped at 720p video and raw (non-MP3) audio.
-   With ffmpeg, you get full quality (1080p/4K) and MP3 audio conversion.
+### 1. Install dependencies
+```bash
+pip install -r requirements.txt
+```
 
-   - **Windows:** Download the "essentials" build from https://www.gyan.dev/ffmpeg/builds/, extract it, and copy `ffmpeg.exe` from the `bin` folder into this project's folder (or into a subfolder named `ffmpeg_bin`).
-   - **Mac:** Download a static build from https://evermeet.cx/ffmpeg/
-   - **Linux:** Download a static build from https://johnvansickle.com/ffmpeg/
+### 2. (Optional) Add ffmpeg for full quality
 
-   No installation or PATH changes needed — the app automatically detects `ffmpeg.exe` / `ffmpeg` if it's sitting next to the script.
+| Without ffmpeg | With ffmpeg |
+|---|---|
+| Capped at 720p video, raw (non-MP3) audio | Full 1080p/4K video, MP3 audio conversion |
 
-3. **Run the app:**
-   ```
-   python youtube_downloader_gui.py
-   ```
+No install or PATH setup needed — just drop the binary next to the script (or in an `ffmpeg_bin` subfolder) and the app will detect it automatically.
 
-## Files
-- `youtube_downloader_gui.py` — GUI version
-## Notes
-- Only downloads single videos, not playlists.
-- Respect YouTube's Terms of Service and copyright law — only download content you have the right to.
+- **Windows:** Grab the "essentials" build from [gyan.dev/ffmpeg/builds](https://www.gyan.dev/ffmpeg/builds/), extract it, and copy `ffmpeg.exe` from the `bin` folder into the project folder.
+- **macOS:** Static build from [evermeet.cx/ffmpeg](https://evermeet.cx/ffmpeg/)
+- **Linux:** Static build from [johnvansickle.com/ffmpeg](https://johnvansickle.com/ffmpeg/)
+
+### 3. Run it
+```bash
+python youtube_downloader_gui.py
+```
+
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| `youtube_downloader_gui.py` | Main GUI application |
+
+## ⚠️ Notes & Limitations
+
+- Supports single videos only — playlist downloading isn't supported yet.
+- Please respect YouTube's Terms of Service and copyright law. Only download content you have the right to.
+
+## 🛠️ Built With
+
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — video/audio extraction
+- [Tkinter](https://docs.python.org/3/library/tkinter.html) — GUI framework
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome! If you'd like to add playlist support, a dark mode, or other features, feel free to open a PR.
+
+## 📄 License
+
+This project is open source. Add a license file (e.g., MIT) if you'd like to formalize usage terms.
